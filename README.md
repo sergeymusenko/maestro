@@ -1,1 +1,1 @@
-##Вedicated to maestro Musenko
+# Dedicated to maestro Musenko
